@@ -1,8 +1,8 @@
 baseURL = "https://zivngit.github.io/"
-languageCode = "zh-Hant"
+locale = "zh-tw"
 title = "zivngit 的部落格"
 theme = "PaperMod"
-defaultContentLanguage = "zh-Hant"
+defaultContentLanguage = "zh-tw"
 hasCJKLanguage = true
 paginate = 10
 
