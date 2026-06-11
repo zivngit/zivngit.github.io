@@ -1,0 +1,48 @@
+baseURL = "https://zivngit.github.io/"
+languageCode = "zh-Hant"
+title = "zivngit 的部落格"
+theme = "PaperMod"
+defaultContentLanguage = "zh-Hant"
+hasCJKLanguage = true
+paginate = 10
+
+[params]
+  author = "zivngit"
+  description = "分享技術、想法與生活"
+  homeInfoParams = { Title = "Hi, 我是 zivngit", Content = "歡迎來到我的部落格，這裡記錄我的技術學習與生活雜記。" }
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  defaultTheme = "auto"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/zivngit"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "標籤"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    identifier = "archives"
+    name = "歸檔"
+    url = "/archives/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "搜尋"
+    url = "/search/"
+    weight = 40
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
